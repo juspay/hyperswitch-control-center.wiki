@@ -1,24 +1,18 @@
-# Project Documentation
+# Changelog
 
-## 📋 Table of Contents
+All product changes, new feature releases and major bug fixes are documented here.
 
-# Project Documentation
+---
 
-## 📋 Table of Contents
+# [24 Sep 2024] - Product Changes
 
-### Changelog
-- [Product Changelog](https://github.com/juspay/hyperswitch-control-center/wiki/%5BFEATURE%5D-User-Restructuring)
+### New Features
+- **[User Restructuring](https://github.com/juspay/hyperswitch-control-center/wiki/%5BFEATURE%5D-User-Restructuring):** Ability to create users on a profile level, ability to view aggregated analytics across the organisation
 
 
-### Changelog
-- [Latest Changelog](Product-Changelog.md)
-- [Archived Releases](Changelog/Archive.md)
+### Minor Change
+- **[Change Name](https://github.com/juspay/hyperswitch-control-center/wiki/Minor-Changes-YYYY-MM-DD):** Description of small changes or adjustments.
+  - Example: "Updated color scheme for better readability."
 
-### Features
-- [Feature Overview](Features/Overview.md)
-- [New Feature 1](Features/New_Feature_1.md)
-- [New Feature 2](Features/New_Feature_2.md)
+---
 
-### User Guide
-- [Getting Started](UserGuide/Getting_Started.md)
-- [FAQ](UserGuide/
