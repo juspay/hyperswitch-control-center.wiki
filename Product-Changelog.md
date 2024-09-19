@@ -2,6 +2,14 @@
 
 ## 📋 Table of Contents
 
+# Project Documentation
+
+## 📋 Table of Contents
+
+### Changelog
+- [Product Changelog](https://github.com/juspay/hyperswitch-control-center/wiki/Product-Changelog)
+
+
 ### Changelog
 - [Latest Changelog](Product-Changelog.md)
 - [Archived Releases](Changelog/Archive.md)
