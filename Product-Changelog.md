@@ -7,7 +7,7 @@
 ## 📋 Table of Contents
 
 ### Changelog
-- [Product Changelog](https://github.com/juspay/hyperswitch-control-center/wiki/Product-Changelog)
+- [Product Changelog](https://github.com/juspay/hyperswitch-control-center/wiki/%5BFEATURE%5D-User-Restructuring)
 
 
 ### Changelog
