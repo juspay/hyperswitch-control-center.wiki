@@ -45,8 +45,4 @@ Previously, we only had the concepts of Organisation and Merchant in the dashboa
 ### Things to note:
 1. The dashboard pages adapt to the context of the currently selected profile, merchant, or organisation. To view data or invite users for a different profile, merchant, or organisation, simply switch the selection using the dropdown. Once the appropriate context is set, the pages will adjust accordingly, allowing you to proceed with the workflows as described above.
 
-2. Merchant admins can access merchant and profile-level selections in the analytics, team, and payment operations pages. Org admins have access to organisation, merchant, and profile-level options, while profile admins are limited to profile-level options only.
-
-
-
-
+2. Merchant admins can access merchant and profile-level selections in the analytics, team, and payment operations pages. Org admins have access to organisation, merchant, and profile-level options, while profile admins are limited to profile-level options only
