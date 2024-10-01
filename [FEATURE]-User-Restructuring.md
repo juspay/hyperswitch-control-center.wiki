@@ -13,12 +13,16 @@ Previously, we only had the concepts of Organisation and Merchant in the dashboa
 <img width="1082" alt="Screenshot 2024-10-01 at 3 09 30 PM" src="https://github.com/user-attachments/assets/7f4e9e2e-85a0-491e-bf7a-bdfd7dc9722d">
 
 
+
 2. Ability to view complete team (all users under you) or people who are part of a specific profile, merchant or organisation, inside the Settings -> Users section
 <img width="1093" alt="Screenshot 2024-10-01 at 3 12 52 PM" src="https://github.com/user-attachments/assets/501ff9af-9636-4df8-a9c7-f588d5e61478">
 
 
+
+
 3. Ability to view all roles or roles defined at organisation, merchant or profile level
 <img width="1124" alt="Screenshot 2024-10-01 at 3 13 59 PM" src="https://github.com/user-attachments/assets/f2bf048e-ec22-4806-9099-589c61485097">
+
 
 
 4. Ability to switch between merchants, organisations, and profiles. The creation of new merchants and profiles happens via the same dropdown
