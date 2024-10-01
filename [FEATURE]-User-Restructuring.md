@@ -33,7 +33,7 @@ Previously, we only had the concepts of Organisation and Merchant in the dashboa
 7. Connectors and workflows now by default take the profile id that is selected in the dashboard. Previously, profile selection was provided as a choice during the setup
 <img width="1070" alt="Screenshot 2024-10-01 at 3 29 28 PM" src="https://github.com/user-attachments/assets/cd09c64e-5496-4c21-bffd-b678cfb7fbe1">
 
-8. API keys were, and still are, available only at the profile level
+8. API keys were, and still are, available only at the merchant level
 
 9. The Configure PMTs page now exclusively displays payment methods related to the specific profile selected in the current view.
 
