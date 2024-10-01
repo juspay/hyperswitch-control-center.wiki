@@ -4,8 +4,8 @@
 
 ### Previous workflow
 Previously, we only had the concepts of Organisation and Merchant in the dashboard
-* A user that signed up would by default be assigned organisation admin role. This user could then invite other people from their team under the hierarchy of Merchant for different roles like merchant admin, merchant view etc.
-* Analytics and payment operations sections always had only merchant specific data with the ability to switch merchants at the top right
+* A user that signed up would by default be assigned organisation admin role. This user could then invite other team members under the Merchant hierarchy for roles like merchant admin, merchant view, etc.
+* Analytics and payment operations sections always had only merchant specific data with the ability to switch merchants from the top-right dropdown
 <img width="742" alt="Screenshot 2024-10-01 at 2 33 59 PM" src="https://github.com/user-attachments/assets/43e2b8bb-cd98-4a35-8085-5dc8030cb9c0">
 
 ### New workflow
@@ -30,7 +30,7 @@ Previously, we only had the concepts of Organisation and Merchant in the dashboa
 6. Ability to view merchant or profile specific data in payment operations
 <img width="1103" alt="Screenshot 2024-10-01 at 3 28 21 PM" src="https://github.com/user-attachments/assets/f51e8369-7923-4e43-85ec-87c2bf3ad5e3">
 
-7. Connectors and workflows now by default take the profile id that is selected in the dashboard. Previously, profile selection was provided as a choice during the setup
+7. Connectors and workflows now by default take the profile that is selected in the dashboard. Previously, profile selection was provided as a choice during the setup
 <img width="1070" alt="Screenshot 2024-10-01 at 3 29 28 PM" src="https://github.com/user-attachments/assets/cd09c64e-5496-4c21-bffd-b678cfb7fbe1">
 
 8. API keys were, and still are, available only at the merchant level
