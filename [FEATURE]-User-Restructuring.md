@@ -34,3 +34,19 @@ Previously, we only had the concepts of Organisation and Merchant in the dashboa
 <img width="1070" alt="Screenshot 2024-10-01 at 3 29 28 PM" src="https://github.com/user-attachments/assets/cd09c64e-5496-4c21-bffd-b678cfb7fbe1">
 
 8. API keys were, and still are, available only at the profile level
+
+9. The Configure PMTs page now exclusively displays payment methods related to the specific profile selected in the current view.
+
+10. Global search allows users to find payments based on their access level. Organization-level users can search across all merchants and profiles, merchant-level users can search across all profiles within their merchant, and profile-level users are restricted to their own profile. If a user belongs to multiple merchants or profiles, the search will include results from all their associated accounts.
+<img width="757" alt="Screenshot 2024-10-01 at 4 28 13 PM" src="https://github.com/user-attachments/assets/516637c3-3a31-4db9-8694-1814771c2e9f">
+
+
+
+### Things to note:
+1. The dashboard pages adapt to the context of the currently selected profile, merchant, or organization. To view data or invite users for a different profile, merchant, or organization, simply switch the selection using the dropdown. Once the appropriate context is set, the pages will adjust accordingly, allowing you to proceed with the workflows as described above.
+
+2. Merchant admins can access merchant and profile-level selections in the analytics, team, and payment operations pages. Org admins have access to organization, merchant, and profile-level options, while profile admins are limited to profile-level options only.
+
+
+
+
