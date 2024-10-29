@@ -2,6 +2,11 @@ All product changes, new feature releases and major bug fixes are documented her
 
 ---
 
+# [29 Oct 2024] - Product Changes
+
+### New Features
+- **[Easier Navigation](https://github.com/juspay/hyperswitch-control-center/wiki/%5BFEATURE%5D-Easier-Navigation):** Enables users to seamlessly navigate between various payment, refund, and dispute statuses.
+
 # [24 Sep 2024] - Product Changes
 
 ### New Features
