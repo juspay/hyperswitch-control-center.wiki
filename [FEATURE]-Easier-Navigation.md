@@ -1,17 +1,13 @@
 ## What is the Change?
-Easier navigation between different payment status
+Simplified navigation for payment statuses
 
 ### Previous workflow
-We had to filter for status to find succeeded, failed, cancelled payments
+Required manual filtering to view payments by status (succeeded, failed, cancelled etc.)
 
 <img width="493" alt="Screenshot 2024-10-30 at 10 42 32 AM" src="https://github.com/user-attachments/assets/61973aca-53fb-4ae4-9387-e8eaf938f641">
 
 
-
 ### New workflow
-Navigational views that allow for quick access between all payments, successful payments, failed payments, dropoffs and cancelled payments
+Quick-access navigation for easier switching between views: succeeded, failed, dropoffs, and cancelled payments.
 
-
-
-### Things to note:
-1. 
+<img width="1096" alt="Screenshot 2024-10-30 at 10 42 58 AM" src="https://github.com/user-attachments/assets/d05644d4-dc71-478c-8398-747c16b8ab0f">
