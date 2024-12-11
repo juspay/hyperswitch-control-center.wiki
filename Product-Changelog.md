@@ -1,6 +1,10 @@
 All product changes, new feature releases and major bug fixes are documented here.
 
 ---
+# [11 Dec 2024] - Product Changes
+
+### Changes
+- **[Modified OMP switch](https://github.com/juspay/hyperswitch-control-center/wiki/%5BCHANGE%5D-Organisation-Merchant-Profile-Switch):** Update on user navigation between organisation, merchant, and profile levels.
 
 # [29 Oct 2024] - Product Changes
 
