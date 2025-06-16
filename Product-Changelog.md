@@ -16,6 +16,10 @@ All product changes, new feature releases and major bug fixes are documented her
 ### New Features
 - **[User Restructuring](https://github.com/juspay/hyperswitch-control-center/wiki/%5BFEATURE%5D-User-Restructuring):** Ability to create users on a profile level, ability to view aggregated analytics across the organisation
 
-
 ### Changes
 - **[Modified Connector Flow](https://github.com/juspay/hyperswitch-control-center/wiki/%5BCHANGE%5D-Modified-Connector-Flow):** Easier and more secure way to update connector credentials
+
+# [April 2025] - Product Changes
+
+### New Features
+- **[Modularity Release](https://github.com/juspay/hyperswitch-control-center/wiki/%5BFEATURE%5D-Modularity-Release):** Launch of five new modular products in the dashboard
