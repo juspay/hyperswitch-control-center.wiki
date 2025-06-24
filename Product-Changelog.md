@@ -23,3 +23,9 @@ All product changes, new feature releases and major bug fixes are documented her
 
 ### New Features
 - **[Modularity Release](https://github.com/juspay/hyperswitch-control-center/wiki/%5BFEATURE%5D-Modularity-Release):** Launch of five new modular products in the dashboard
+
+# [June 2025] - Product Changes
+
+### New Features
+- **[Auth Based Routing & Webhook Details](https://github.com/juspay/hyperswitch-control-center/wiki/%5BFEATURE%5D-Auth-Based-Routing-&-Webhook-Details):** Introduction of auth based routing and webhook details page
+
